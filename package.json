@@ -1,0 +1,21 @@
+{
+  "name": "personarank",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PersonaRank — 本地心理自评工具",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.9.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}

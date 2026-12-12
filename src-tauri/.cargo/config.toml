@@ -1,0 +1,8 @@
+# 本机没有 MSVC 工具链，使用 MinGW-w64 (windows-gnu) 构建。
+# 构建前请确保 x86_64-w64-mingw32-gcc 在 PATH 中。
+[build]
+target = "x86_64-pc-windows-gnu"
+
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc"
+ar = "x86_64-w64-mingw32-ar"
